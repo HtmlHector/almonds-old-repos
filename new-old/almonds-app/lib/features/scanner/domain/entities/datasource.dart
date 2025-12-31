@@ -1,0 +1,1 @@
+enum DataSource { OpenFoodFacts, Edanam }

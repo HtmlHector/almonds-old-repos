@@ -1,0 +1,1 @@
+enum ScoreType { EXCELLENT, GOOD, FAIR, POOR, VERYPOOR }
